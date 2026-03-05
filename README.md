@@ -15,7 +15,7 @@ A2: Closet (ground-truth)
 
 video:
 
-<video src="samples/.mp4" width="300" controls></video>
+<video src="samples/30k-21-3-2|P2|1920|2401.mp4" width="300" controls></video>
 
 Example 2
 
@@ -31,7 +31,7 @@ A4: Put cutting-board to the other person (ground-truth)
 
 video:
 
-<video src="samples/_2.mp4" width="300" controls></video>
+<video src="samples/28k-22-2-2|P2|0|428.mp4" width="300" controls></video>
 
 ### 🎬 Open-set Examples
 
